@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: greencity-backend
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: CLIENT_URL
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: WAQI_API_TOKEN
+        sync: false
+      - key: OPENAQ_API_KEY
+        sync: false
+      - key: NOMINATIM_USER_AGENT
+        value: GreenCityGlobalPlatform/1.0 (contact@greencity.global)

@@ -1,0 +1,58 @@
+{
+  "brand": "GreenCity – One Earth, One Future",
+  "tagline": "Think Global. Act Local. Protect Our Planet.",
+  "skipToContent": "Skip to main content",
+  "nav": {
+    "home": "Home",
+    "dashboard": "Global Dashboard",
+    "calculator": "Carbon Calculator",
+    "planner": "Green Planner",
+    "map": "World Green Map",
+    "climate": "Climate & Environment",
+    "community": "Community",
+    "about": "About",
+    "login": "Login",
+    "register": "Register",
+    "admin": "Admin",
+    "logout": "Logout"
+  },
+  "hero": {
+    "badge": "Global Environmental Intelligence & Action",
+    "heading": "One Planet. One Mission. A Greener Future.",
+    "subtitle": "Explore our planet, understand your environmental impact, and take action for a sustainable world.",
+    "ctaCalculator": "Calculate Carbon Footprint",
+    "ctaMap": "Explore World Map",
+    "ctaJoin": "Join Global Green Movement"
+  },
+  "location": {
+    "globalView": "Global View",
+    "countryView": "Country View",
+    "cityView": "City View",
+    "searchPlaceholder": "Search any city or region worldwide...",
+    "selectCountry": "Select country",
+    "useMyLocation": "Use My Location",
+    "detecting": "Detecting...",
+    "activeScope": "Active Scope"
+  },
+  "stats": {
+    "updates": "Global Environmental Updates",
+    "countries": "Participating Countries",
+    "pledges": "Community Pledges",
+    "locations": "Verified Green Locations",
+    "plantations": "Plantation Activities",
+    "demoNotice": "Includes clearly labeled sample demo records alongside verified live datasets."
+  },
+  "common": {
+    "loading": "Loading...",
+    "unavailableData": "Environmental data is currently unavailable for this location.",
+    "live": "Live",
+    "historical": "Historical",
+    "verified": "Verified",
+    "unverified": "Community Submitted (Pending Verification)",
+    "save": "Save",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "metric": "Metric (km, kg)",
+    "imperial": "Imperial (mi, lb)"
+  }
+}
